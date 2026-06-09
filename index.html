@@ -1,0 +1,316 @@
+Below is a modern single-page website for a **Forex Trading Seminar in Turkey**. You can save it as `index.html` and open it in a browser.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turkey Forex Summit 2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+.hero{
+    min-height:100vh;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4f?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#f59e0b;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#d97706;
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:2.5rem;
+    color:#0f172a;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.speakers{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.speaker{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.speaker img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.speaker-content{
+    padding:20px;
+}
+
+.schedule{
+    background:#0f172a;
+    color:white;
+}
+
+.schedule-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.schedule-table td{
+    padding:18px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.register{
+    text-align:center;
+}
+
+form{
+    max-width:700px;
+    margin:30px auto;
+}
+
+input, select{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    background:#020617;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+    .hero-content h1{
+        font-size:2.8rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Turkey Forex Summit 2026</h1>
+        <p>
+            Join leading traders, market analysts, and investors for a powerful
+            forex trading seminar in Istanbul. Learn advanced strategies,
+            risk management, and market opportunities.
+        </p>
+        <a href="#register" class="btn">Reserve Your Seat</a>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Event Highlights</h2>
+    </div>
+
+    <div class="info-grid">
+        <div class="card">
+            <h3>📅 Date</h3>
+            <p>15-16 September 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>📍 Venue</h3>
+            <p>Grand Conference Center, Istanbul, Turkey</p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Focus</h3>
+            <p>Forex Trading, Risk Management, Market Analysis & AI Trading Tools</p>
+        </div>
+
+        <div class="card">
+            <h3>👥 Audience</h3>
+            <p>Beginner, Intermediate and Professional Traders</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Featured Speakers</h2>
+    </div>
+
+    <div class="speakers">
+
+        <div class="speaker">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80">
+            <div class="speaker-content">
+                <h3>Michael Roberts</h3>
+                <p>Senior Forex Market Strategist</p>
+            </div>
+        </div>
+
+        <div class="speaker">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80">
+            <div class="speaker-content">
+                <h3>Sarah Williams</h3>
+                <p>Technical Analysis Expert</p>
+            </div>
+        </div>
+
+        <div class="speaker">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80">
+            <div class="speaker-content">
+                <h3>David Chen</h3>
+                <p>Institutional Trader & Educator</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="schedule">
+    <div class="section-title">
+        <h2 style="color:white;">Event Schedule</h2>
+    </div>
+
+    <table class="schedule-table">
+        <tr>
+            <td>09:00 AM</td>
+            <td>Opening Ceremony & Market Outlook</td>
+        </tr>
+        <tr>
+            <td>10:30 AM</td>
+            <td>Advanced Technical Analysis Workshop</td>
+        </tr>
+        <tr>
+            <td>01:00 PM</td>
+            <td>Forex Risk Management Strategies</td>
+        </tr>
+        <tr>
+            <td>03:00 PM</td>
+            <td>AI & Automated Trading Systems</td>
+        </tr>
+        <tr>
+            <td>05:00 PM</td>
+            <td>Networking Session</td>
+        </tr>
+    </table>
+</section>
+
+<section id="register" class="register">
+    <div class="section-title">
+        <h2>Register Now</h2>
+    </div>
+
+    <p>Limited seats available. Secure your participation today.</p>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number">
+        
+        <select>
+            <option>Beginner Trader</option>
+            <option>Intermediate Trader</option>
+            <option>Professional Trader</option>
+        </select>
+
+        <button class="btn">Submit Registration</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Turkey Forex Summit. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+```
+
+This design includes:
+
+* Full-screen hero section
+* Event highlights
+* Speaker profiles
+* Seminar schedule
+* Registration form
+* Modern responsive layout suitable for a professional forex event in Turkey.
